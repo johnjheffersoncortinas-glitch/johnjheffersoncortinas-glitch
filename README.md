@@ -1,16 +1,27 @@
-## Hi there 👋
+## Hi, I'm Jhefferson👋
 
-<!--
-**johnjheffersoncortinas-glitch/johnjheffersoncortinas-glitch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an IT student from the Philippines with a strong interest in software development and technology. I enjoy learning new programming concepts, building projects, and improving my problem-solving skills.
 
-Here are some ideas to get you started:
+## About Me
+- 🎓 It student
+- 💻 Interested in software development and technologies
+- 📚 Always learning new skills and technologies
+- 🎮 Enjoy gaming, reading, and exploring new ideas
+- 🎸 Guitar enthusiast
+- 🚀 Working toward becoming a better developer every day
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- HTML
+- CSS
+- JavaScript
+- Basic UI/UX Design
+- Problem Solving
+- Git & GitHub
+
+## Goals
+- Build meaningful projects
+- Improve my programming skills
+- Learn modern development tools and frameworks
+- Contribute to open-source projects
+
+"Success is focusing on progress, not just the destination."
